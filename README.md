@@ -6,7 +6,7 @@
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-30%20Days-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 ![Status](https://img.shields.io/badge/Status-Em%20andamento-22C55E?style=for-the-badge)
-![Progresso](https://img.shields.io/badge/Progresso-16%2F30-2563EB?style=for-the-badge)
+![Progresso](https://img.shields.io/badge/Progresso-24%2F30-2563EB?style=for-the-badge)
 
 **Um desafio pessoal para aprender JavaScript escrevendo código de verdade, fortalecendo a lógica e criando consistência nos estudos.**
 
@@ -49,7 +49,8 @@ A proposta não é decorar código nem apenas assistir aulas. O foco é desenvol
 > ✅ **Dia 14 concluído**  
 > ✅ **Dia 15 concluído**  
 > ✅ **Dia 16 concluído**  
-> 🚧 **Próximo: Dia 17 — input**
+> ✅ **Dias 17–24 concluídos**  
+> 🚧 **Próximo: Dia 25 — começar To-Do List**
 
 Até aqui, já pratiquei estruturas de repetição com `for` e `while`, contadores, acumuladores, operadores, condições, DOM, `querySelector`, alteração de conteúdo, `classList`, criação de elementos, funções, eventos e interação por clique.
 
@@ -107,14 +108,14 @@ JavaScript
 - [x] Dia 14 — descanso/revisão
 - [x] Dia 15 — eventos
 - [x] Dia 16 — click
-- [ ] Dia 17 — input
-- [ ] Dia 18 — formulários
-- [ ] Dia 19 — validação
-- [ ] Dia 20 — mini projeto: cadastro
-- [ ] Dia 21 — descanso/revisão
-- [ ] Dia 22 — revisão geral
-- [ ] Dia 23 — revisão DOM
-- [ ] Dia 24 — revisão eventos
+- [x] Dia 17 — input
+- [x] Dia 18 — formulários
+- [x] Dia 19 — validação
+- [x] Dia 20 — mini projeto: cadastro
+- [x] Dia 21 — descanso/revisão
+- [x] Dia 22 — revisão geral
+- [x] Dia 23 — revisão DOM
+- [x] Dia 24 — revisão eventos
 - [ ] Dia 25 — começar To-Do List
 - [ ] Dia 26 — continuar To-Do List
 - [ ] Dia 27 — interações da To-Do List
